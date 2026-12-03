@@ -69,6 +69,14 @@ UCI Student Performance Dataset:
 
 https://archive.ics.uci.edu/dataset/320/student+performance
 
+## Application Preview
+
+### Home Screen
+![ML Insight Home Screen](screenshots/image.png)
+
+### Prediction Result
+![ML Insight Prediction Result](screenshots/2nd.png)
+
 ## Limitations
 
 This project is an educational machine learning application. Predictions are estimates based on historical data and should not be used as guaranteed academic outcomes or for consequential decisions.
