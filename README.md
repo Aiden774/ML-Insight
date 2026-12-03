@@ -4,6 +4,11 @@ ML Insight is a machine-learning-based web application that estimates a student'
 
 The application uses a trained Random Forest regression model and provides an interactive interface built with Streamlit.
 
+## Live Demo
+
+Try the application here: 
+https://ml-insight-app.streamlit.app/
+
 ## Features
 
 - Predicts a student's estimated final grade.
